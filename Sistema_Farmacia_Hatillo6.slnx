@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Farmacia_BLL/">
+    <Project Path="FarmaciaHatillo6_BLL/FarmaciaHatillo6_BLL.csproj" Id="4398ca39-60f9-4f1e-bf80-25987d251bd2" />
+  </Folder>
+  <Folder Name="/Farmacia_DAL/">
+    <Project Path="FarmaciaHatillo6_DAL/FarmaciaHatillo6_DAL.csproj" Id="c0761fe0-3a3f-45eb-a4a1-69e1a56ff2db" />
+  </Folder>
+  <Folder Name="/Farmacia_PL/">
+    <Project Path="FarmaciaHatillo6_PL/FarmaciaHatillo6_PL.csproj" Id="b34944e0-623e-49f2-8087-30c6b644cb69" />
+  </Folder>
+</Solution>

@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B34944E0-623E-49F2-8087-30C6B644CB69}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>FarmaciaHatillo6_PL</RootNamespace>
+    <AssemblyName>FarmaciaHatillo6_PL</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\CantonAgregarModificarPL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\CantonAgregarModificarPL.Designer.cs">
+      <DependentUpon>CantonAgregarModificarPL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\DistritoAgregarModificarPL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\DistritoAgregarModificarPL.Designer.cs">
+      <DependentUpon>DistritoAgregarModificarPL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\EstadoAgregarModificar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\EstadoAgregarModificar.Designer.cs">
+      <DependentUpon>EstadoAgregarModificar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\GeneroAgregarModificar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\GeneroAgregarModificar.Designer.cs">
+      <DependentUpon>GeneroAgregarModificar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\PaisAgregarModificarPL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\PaisAgregarModificarPL.Designer.cs">
+      <DependentUpon>PaisAgregarModificarPL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\ProvinciaAgregarModificarPL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\AgregarModificar\ProvinciaAgregarModificarPL.Designer.cs">
+      <DependentUpon>ProvinciaAgregarModificarPL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\CantonListarPL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\CantonListarPL.Designer.cs">
+      <DependentUpon>CantonListarPL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\DistritoListarPL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\DistritoListarPL.Designer.cs">
+      <DependentUpon>DistritoListarPL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\EstadoListarPL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\EstadoListarPL.Designer.cs">
+      <DependentUpon>EstadoListarPL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\GeneroListarPL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\GeneroListarPL.Designer.cs">
+      <DependentUpon>GeneroListarPL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\PaisListarPL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\PaisListarPL.Designer.cs">
+      <DependentUpon>PaisListarPL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\ProvinciaListarPL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\Listar\ProvinciaListarPL.Designer.cs">
+      <DependentUpon>ProvinciaListarPL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\MenuMantenimiento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogos_y_Mantenimientos\MenuMantenimiento.Designer.cs">
+      <DependentUpon>MenuMantenimiento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Generales\Login\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Generales\Login\Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Generales\Menu\PantallaPrincipalMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Generales\Menu\PantallaPrincipalMenu.Designer.cs">
+      <DependentUpon>PantallaPrincipalMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\AgregarModificar\CantonAgregarModificarPL.resx">
+      <DependentUpon>CantonAgregarModificarPL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\AgregarModificar\DistritoAgregarModificarPL.resx">
+      <DependentUpon>DistritoAgregarModificarPL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\AgregarModificar\EstadoAgregarModificar.resx">
+      <DependentUpon>EstadoAgregarModificar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\AgregarModificar\GeneroAgregarModificar.resx">
+      <DependentUpon>GeneroAgregarModificar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\AgregarModificar\PaisAgregarModificarPL.resx">
+      <DependentUpon>PaisAgregarModificarPL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\AgregarModificar\ProvinciaAgregarModificarPL.resx">
+      <DependentUpon>ProvinciaAgregarModificarPL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\Listar\CantonListarPL.resx">
+      <DependentUpon>CantonListarPL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\Listar\DistritoListarPL.resx">
+      <DependentUpon>DistritoListarPL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\Listar\EstadoListarPL.resx">
+      <DependentUpon>EstadoListarPL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\Listar\GeneroListarPL.resx">
+      <DependentUpon>GeneroListarPL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\Listar\PaisListarPL.resx">
+      <DependentUpon>PaisListarPL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\Listar\ProvinciaListarPL.resx">
+      <DependentUpon>ProvinciaListarPL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogos_y_Mantenimientos\MenuMantenimiento.resx">
+      <DependentUpon>MenuMantenimiento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Generales\Login\Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Generales\Menu\PantallaPrincipalMenu.resx">
+      <DependentUpon>PantallaPrincipalMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\FarmaciaHatillo6_BLL\FarmaciaHatillo6_BLL.csproj">
+      <Project>{4398ca39-60f9-4f1e-bf80-25987d251bd2}</Project>
+      <Name>FarmaciaHatillo6_BLL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FarmaciaHatillo6_DAL\FarmaciaHatillo6_DAL.csproj">
+      <Project>{c0761fe0-3a3f-45eb-a4a1-69e1a56ff2db}</Project>
+      <Name>FarmaciaHatillo6_DAL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Iconos\actualizar 48.png" />
+    <Content Include="Iconos\agregar 48.png" />
+    <Content Include="Iconos\Guardar 48.png" />
+    <Content Include="Iconos\login 48.png" />
+    <Content Include="Iconos\modificar 48.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
